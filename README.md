@@ -14,3 +14,6 @@ Technologies Used
 Project Objective
 The main objective is to help users manage their daily activities and complete tasks on time.
 
+## Jira Project Link
+
+[Click here to view Jira Project](https://vachanagowda88.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none)
